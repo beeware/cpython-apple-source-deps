@@ -56,7 +56,7 @@ BUILD_NUMBER=custom
 
 BZIP2_VERSION=1.0.8
 
-XZ_VERSION=5.6.4
+XZ_VERSION=5.8.5
 
 # Preference is to use OpenSSL 3; however, Cryptography 3.4.8 (and
 # probably some other packages as well) only works with 1.1.1, so
@@ -159,7 +159,7 @@ downloads/bzip2-$(BZIP2_VERSION).tar.gz:
 downloads/xz-$(XZ_VERSION).tar.gz:
 	@echo ">>> Download XZ sources"
 	curl $(CURL_FLAGS) -o $@ \
-		https://tukaani.org/xz/$(notdir $@)
+		https://github.com/tukaani-project/xz/releases/download/v$(XZ_VERSION)/$(notdir $@)
 
 ###########################################################################
 # Setup: OpenSSL
